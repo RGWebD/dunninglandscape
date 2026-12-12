@@ -8,7 +8,7 @@ body{background:radial-gradient(120% 90% at 80% 10%,#2a62c9 0,var(--lawn) 30%,va
 .err{color:#c0392b;font-weight:700;min-height:1.4em}
 .panel{width:min(1100px,94vw);margin:2rem auto;background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(1rem,3vw,2rem);box-shadow:0 30px 60px rgba(0,0,0,.4)}
 .top{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}.top h1{font-size:clamp(2rem,5vw,3rem);color:var(--palm);margin:0}
-.note{background:var(--lime);border-left:6px solid var(--sun);padding:.9rem 1.1rem;border-radius:10px;margin:1rem 0;font-size:.95rem}
+.anote{background:var(--lime);border-left:6px solid var(--sun);padding:.9rem 1.1rem;border-radius:10px;margin:1rem 0;font-size:.95rem}
 .drop{border:3px dashed var(--lawn);border-radius:16px;padding:1.4rem;text-align:center;background:#fff;cursor:pointer;transition:background .2s}
 .drop.over{background:var(--lime)}.drop label{font-weight:800;color:var(--lawn);cursor:pointer}
 .pending{display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-start;margin-top:1rem}
@@ -29,7 +29,7 @@ select{padding:.7rem;border-radius:10px;border:2px solid #c5d3ea;font:inherit}
 <form id="lf"><label for="pw" class="kicker" style="justify-content:center">Password</label><input id="pw" type="password" autocomplete="current-password" required><div class="err" id="err" role="alert"></div><button class="btn" type="submit">Sign in</button></form></div>
 <div id="app" class="panel" hidden>
 <div class="top"><h1>Gallery <span class="acc">manager</span></h1><div class="btns" style="margin:0"><a class="btn ghost sm" href="../gallery.html" target="_blank">View gallery</a><button class="btn ghost sm" id="out">Sign out</button></div></div>
-<p class="note"><b>How saving works in this preview:</b> changes are saved in this browser only, so you can try the manager now. On the live site, changes will publish for every visitor. Use <b>Export gallery.json</b> to download the current list.</p>
+<p class="anote"><b>How saving works in this preview:</b> changes are saved in this browser only, so you can try the manager now. On the live site, changes will publish for every visitor. Use <b>Export gallery.json</b> to download the current list.</p>
 <div class="drop" id="drop"><label for="file">Drop photos here or click to choose files</label><input id="file" type="file" accept="image/*" multiple hidden></div>
 <div id="pend"></div>
 <ul class="list" id="list" aria-label="Gallery photos (drag to reorder)"></ul>
