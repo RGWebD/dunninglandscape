@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /dunninglandscape/admin/
+Disallow: /admin/
+Sitemap: https://rgwebd.github.io/dunninglandscape/sitemap.xml
